@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Design System - Rescate Animal</title>
+
+    <!-- Conexión con nuestro archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Design System</h1>
+        <p>Rescate y adopción animal</p>
+    </header>
+        
+<main>
+
+    <section class="section-demo">
+
+        <h2>Paleta de colores corporativos</h2>
+
+        <p>
+            Colores oficiales del Design System
+            de Rescate Animal.
+        </p>
+
+        <div class="color-grid">
+
+            <div class="color-card">
+                <div class="color-box primary"></div>
+                <h3>Color primario</h3>
+                <p>#247A50</p>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box secondary"></div>
+                <h3>Color secundario</h3>
+                <p>#E6A84A</p>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box success"></div>
+                <h3>Color de éxito</h3>
+                <p>#21865A</p>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box error"></div>
+                <h3>Color de error</h3>
+                <p>#D94343</p>
+            </div>
+
+            <div class="color-card">
+                <div class="color-box warning"></div>
+                <h3>Color de advertencia</h3>
+                <p>#E5A12C</p>
+            </div>
+
+        </div>
+
+    </section>
+    
+<!-- SECCION DE TIPOGRAFIA -->
+
+<section class="section-demo typography-demo">
+
+    <h2>Tipografía y jerarquía visual</h2>
+
+    <p class="section-description">
+        Estilos tipográficos oficiales de nuestro
+        Design System.
+    </p>
+
+    <div class="typography-card">
+
+        <h1 class="text-h1">
+            Título principal H1
+        </h1>
+
+        <h2 class="text-h2">
+            Título de sección H2
+        </h2>
+
+        <h3 class="text-h3">
+            Título de componente H3
+        </h3>
+
+        <p class="text-normal">
+            Este es un ejemplo de párrafo normal.
+            Se utilizará para mostrar información
+            sobre los animales rescatados.
+        </p>
+
+        <p class="text-muted">
+            Este es un texto secundario o descriptivo.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SECCION DE BOTONES -->
+
+<section class="section-demo buttons-demo">
+
+    <h2>Componentes: Botones</h2>
+
+    <p class="section-description">
+        Variantes y estados de los botones
+        de nuestro Design System.
+    </p>
+
+    <div class="buttons-card">
+
+        <div class="button-group">
+            <h3>Botón primario</h3>
+            <button class="btn btn-primary">
+                Registrar rescate
+            </button>
+        </div>
+
+        <div class="button-group">
+            <h3>Botón secundario</h3>
+            <button class="btn btn-secondary">
+                Consultar información
+            </button>
+        </div>
+
+        <div class="button-group">
+            <h3>Botón de éxito</h3>
+            <button class="btn btn-success">
+                Aprobar adopción
+            </button>
+        </div>
+
+        <div class="button-group">
+            <h3>Botón de error</h3>
+            <button class="btn btn-error">
+                Eliminar registro
+            </button>
+        </div>
+
+        <div class="button-group">
+            <h3>Botón deshabilitado</h3>
+            <button class="btn btn-disabled" disabled>
+                Acción no disponible
+            </button>
+        </div>
+
+        <div class="button-group">
+            <h3>Botón de contorno</h3>
+            <button class="btn btn-outline">
+                Ver detalles
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section-demo cards-demo">
+    <h2>Componentes: Tarjetas</h2>
+
+    <p class="section-description">
+        Tarjetas informativas para mostrar animales
+        rescatados y procesos de adopción.
+    </p>
+
+    <div class="cards-container">
+
+        <article class="animal-card">
+            <div class="animal-card-header">
+                <span class="status status-warning">En recuperación</span>
+            </div>
+
+            <h3>Luna</h3>
+            <p class="animal-category">Perro · Hembra · 2 años</p>
+            <p>
+                Fue rescatada y actualmente recibe
+                atención y cuidados.
+            </p>
+
+            <button class="btn btn-primary">
+                Ver información
+            </button>
+        </article>
+
+        <article class="animal-card">
+            <div class="animal-card-header">
+                <span class="status status-success">Disponible</span>
+            </div>
+
+            <h3>Max</h3>
+            <p class="animal-category">Perro · Macho · 3 años</p>
+            <p>
+                Se encuentra listo para encontrar
+                una familia responsable.
+            </p>
+
+            <button class="btn btn-primary">
+                Adoptar
+            </button>
+        </article>
+
+        <article class="animal-card">
+            <div class="animal-card-header">
+                <span class="status status-info">Registrado</span>
+            </div>
+
+            <h3>Toby</h3>
+            <p class="animal-category">Gato · Macho · 1 año</p>
+            <p>
+                Su caso fue registrado y está
+                pendiente de evaluación.
+            </p>
+
+            <button class="btn btn-outline">
+                Ver detalles
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<section class="section-demo forms-demo">
+    <h2>Componentes: Campos de formularios</h2>
+
+    <p class="section-description">
+        Elementos para registrar información de animales rescatados.
+    </p>
+
+    <div class="form-card">
+
+        <div class="form-group">
+            <label for="animal-name">Nombre del animal</label>
+            <input
+                type="text"
+                id="animal-name"
+                placeholder="Ejemplo: Luna"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="animal-age">Edad aproximada</label>
+            <input
+                type="number"
+                id="animal-age"
+                placeholder="Edad en años"
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="animal-description">Descripción del caso</label>
+            <textarea
+                id="animal-description"
+                rows="4"
+                placeholder="Describe la situación del animal..."
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="contact-email">Correo de contacto</label>
+            <input
+                type="email"
+                id="contact-email"
+                placeholder="correo@ejemplo.com"
+            >
+        </div>
+
+        <button class="btn btn-primary">
+            Registrar información
+        </button>
+
+    </div>
+</section>
+
+<section class="section-demo selectors-demo">
+    <h2>Componentes: Listas y selectores</h2>
+
+    <p class="section-description">
+        Opciones para clasificar la información de los animales.
+    </p>
+
+    <div class="form-card">
+
+        <div class="form-group">
+            <label for="animal-species">Especie</label>
+            <select id="animal-species">
+                <option value="">Seleccionar especie</option>
+                <option>Perro</option>
+                <option>Gato</option>
+                <option>Otro</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="animal-sex">Sexo</label>
+            <select id="animal-sex">
+                <option value="">Seleccionar sexo</option>
+                <option>Macho</option>
+                <option>Hembra</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="animal-status">Estado del animal</label>
+            <select id="animal-status">
+                <option value="">Seleccionar estado</option>
+                <option>Rescatado</option>
+                <option>En recuperación</option>
+                <option>Disponible para adopción</option>
+                <option>Adoptado</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Tipo de atención</label>
+
+            <label class="radio-option">
+                <input type="radio" name="attention" value="veterinary">
+                Atención veterinaria
+            </label>
+
+            <label class="radio-option">
+                <input type="radio" name="attention" value="temporary">
+                Hogar temporal
+            </label>
+
+            <label class="radio-option">
+                <input type="radio" name="attention" value="adoption">
+                Proceso de adopción
+            </label>
+        </div>
+
+    </div>
+</section>
+
+<section class="section-demo alerts-demo">
+    <h2>Componentes: Alertas y notificaciones</h2>
+
+    <p class="section-description">
+        Mensajes visuales para informar al usuario sobre diferentes situaciones.
+    </p>
+
+    <div class="alerts-container">
+
+        <div class="alert alert-success">
+            <strong>¡Operación exitosa!</strong>
+            El animal fue registrado correctamente.
+        </div>
+
+        <div class="alert alert-error">
+            <strong>¡Error!</strong>
+            No se pudo completar el registro del animal.
+        </div>
+
+        <div class="alert alert-warning">
+            <strong>Advertencia:</strong>
+            Faltan datos por completar en el formulario.
+        </div>
+
+        <div class="alert alert-info">
+            <strong>Información:</strong>
+            El proceso de adopción está pendiente de revisión.
+        </div>
+
+    </div>
+</section>
+
+<section class="section-demo tables-demo">
+    <h2>Componentes: Tablas</h2>
+
+    <p class="section-description">
+        Tabla para visualizar los registros de animales rescatados.
+    </p>
+
+    <div class="table-container">
+
+        <table class="data-table">
+            <caption>Registro de animales rescatados</caption>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Especie</th>
+                    <th>Estado</th>
+                    <th>Fecha de rescate</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>Luna</td>
+                    <td>Perro</td>
+                    <td>En recuperación</td>
+                    <td>10/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>002</td>
+                    <td>Max</td>
+                    <td>Perro</td>
+                    <td>Disponible</td>
+                    <td>11/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>003</td>
+                    <td>Toby</td>
+                    <td>Gato</td>
+                    <td>Registrado</td>
+                    <td>12/12/2026</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+</section>
+
+<section class="section-demo badges-demo">
+    <h2>Componentes: Etiquetas de estado</h2>
+
+    <p class="section-description">
+        Indicadores visuales para identificar el estado de los animales.
+    </p>
+
+    <div class="badges-card">
+
+        <div class="badge-group">
+            <span class="badge badge-registered">Rescatado</span>
+            <p>Animal que ya ingresó al sistema.</p>
+        </div>
+
+        <div class="badge-group">
+            <span class="badge badge-recovery">En recuperación</span>
+            <p>Animal que recibe atención y cuidados.</p>
+        </div>
+
+        <div class="badge-group">
+            <span class="badge badge-available">Disponible</span>
+            <p>Animal preparado para adopción.</p>
+        </div>
+
+        <div class="badge-group">
+            <span class="badge badge-adopted">Adoptado</span>
+            <p>Animal que ya encontró un hogar.</p>
+        </div>
+
+        <div class="badge-group">
+            <span class="badge badge-pending">Pendiente</span>
+            <p>Proceso que todavía necesita revisión.</p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+</body>
+
+</html>
