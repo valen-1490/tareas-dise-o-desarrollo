@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para registrar reportes de animales rescatados.">
+    <title>Reportar un caso | Rescate animal</title>
+    <link rel="stylesheet" href="design-systems/styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Registro de animales</h1>
+        <p>Formulario para reportar un caso de rescate.</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="reportar.html" aria-current="page">Reportar</a>
+        <a href="rescate.html">Rescates</a>
+    </nav>
+
+    <main class="page-container">
+        <section class="form-card" aria-labelledby="form-title">
+            <h2 id="form-title">Registrar un nuevo caso</h2>
+            <p class="form-description">Complete la información solicitada sobre el animal rescatado.</p>
+
+            <form action="#" method="get">
+                <div class="form-group">
+                    <label for="numero-caso">Número de caso</label>
+                    <input type="text" id="numero-caso" name="numero-caso" placeholder="Ej. 003" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="genero">Género</label>
+                    <select id="genero" name="genero" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="macho">Macho</option>
+                        <option value="hembra">Hembra</option>
+                        <option value="desconocido">No identificado</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="especie">Especie</label>
+                    <input type="text" id="especie" name="especie" placeholder="Ej. Canino o felino" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="estado">Estado actual</label>
+                    <select id="estado" name="estado" required>
+                        <option value="">Seleccione el estado</option>
+                        <option value="rescatado">Rescatado</option>
+                        <option value="recuperacion">En recuperación</option>
+                        <option value="adopcion">En proceso de adopción</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="categoria">Categoría</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Seleccione una categoría</option>
+                        <option value="perros">Perros</option>
+                        <option value="gatos">Gatos</option>
+                        <option value="fauna-salvaje">Fauna salvaje</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <fieldset class="urgency-fieldset">
+                        <legend>Urgencia médica</legend>
+                        <div class="urgency-options">
+                            <label class="radio-option"><input type="radio" name="urgencia" value="alta" required> Alta</label>
+                            <label class="radio-option"><input type="radio" name="urgencia" value="media"> Media</label>
+                            <label class="radio-option"><input type="radio" name="urgencia" value="baja"> Baja</label>
+                        </div>
+                    </fieldset>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Detalle del estado actual de la mascota</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" placeholder="Describa el estado actual de la mascota..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit">Enviar reporte</button>
+                    <button class="btn btn-secondary" type="reset">Limpiar formulario</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Rescate y adopción animal · 2026</p>
+    </footer>
+</body>
+</html>

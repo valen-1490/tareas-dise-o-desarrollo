@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de rescate y adopción animal.">
+    <title>Dashboard | Rescate y adopción animal</title>
+    <link rel="stylesheet" href="design-systems/styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Rescate y adopción animal</h1>
+        <p>Ayudamos a los animales que necesitan un hogar seguro.</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="reportar.html">Reportar</a>
+        <a href="rescate.html">Rescates</a>
+    </nav>
+
+    <main class="page-container">
+        <section class="page-intro" aria-labelledby="dashboard-title">
+            <h2 id="dashboard-title">Bienvenido al sistema de rescate</h2>
+            <p>Somos una organización sin fines de lucro dedicada al rescate y adopción de animales necesitados.</p>
+        </section>
+
+        <div class="dashboard-grid">
+            <section class="animal-card dashboard-card">
+                <div class="animal-card-header">
+                    <h3>Nuestra misión</h3>
+                    <span class="status status-success">Compromiso social</span>
+                </div>
+                <p>Rescatamos animales que se encuentran huérfanos, abandonados o en situación de riesgo, y gestionamos su adopción responsable.</p>
+                <p>Trabajamos con amor y dedicación para que cada animal tenga una mejor calidad de vida y encuentre un hogar seguro.</p>
+            </section>
+
+            <section class="animal-card dashboard-card">
+                <div class="animal-card-header">
+                    <h3>Conoce nuestro trabajo</h3>
+                    <span class="status status-info">Desde 1990</span>
+                </div>
+                <p>Esta iniciativa funciona desde el 12 de abril de 1990. Cada reporte y cada rescate contribuyen a mejorar la vida de los animales.</p>
+                <div class="card-actions">
+                    <a class="btn btn-primary" href="reportar.html">Reportar un caso</a>
+                    <a class="btn btn-outline" href="rescate.html">Ver rescates</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>Rescate y adopción animal · 2026</p>
+    </footer>
+</body>
+</html>

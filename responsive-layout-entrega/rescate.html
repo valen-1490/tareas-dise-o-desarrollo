@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Listado de casos de rescate y adopción animal.">
+    <title>Registro de rescates | Rescate animal</title>
+    <link rel="stylesheet" href="design-systems/styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>Registro de rescates y adopciones</h1>
+        <p>Consulta los casos registrados en el sistema.</p>
+    </header>
+
+    <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="reportar.html">Reportar</a>
+        <a href="rescate.html" aria-current="page">Rescates</a>
+    </nav>
+
+    <main class="page-container">
+        <section aria-labelledby="rescue-title">
+            <div class="page-intro">
+                <h2 id="rescue-title">Listado general de casos</h2>
+                <p>En este apartado se muestran los casos registrados y su estado actual.</p>
+            </div>
+
+            <div class="table-container">
+                <table class="data-table">
+                    <caption>Listado de casos de rescate</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">N.º de caso</th>
+                            <th scope="col">Género</th>
+                            <th scope="col">Especie</th>
+                            <th scope="col">Estado</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Urgencia médica</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Macho</td>
+                            <td>Felino</td>
+                            <td><span class="badge badge-recovery">Rescatado</span></td>
+                            <td>Gato</td>
+                            <td><span class="badge urgency-high">Alta</span></td>
+                        </tr>
+                        <tr>
+                            <td>002</td>
+                            <td>Hembra</td>
+                            <td>Canino</td>
+                            <td><span class="badge badge-available">En proceso de adopción</span></td>
+                            <td>Perro</td>
+                            <td><span class="badge urgency-medium">Media</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>Rescate y adopción animal · 2026</p>
+    </footer>
+</body>
+</html>
